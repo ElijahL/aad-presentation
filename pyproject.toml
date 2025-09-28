@@ -1,0 +1,14 @@
+[project]
+name = "algo-adjoint-differentiation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "graphviz>=0.21",
+    "ipykernel>=6.30.1",
+    "ipython>=9.5.0",
+    "pandas>=2.3.2",
+    "scipy>=1.16.2",
+    "torch>=2.8.0",
+]
